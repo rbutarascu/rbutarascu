@@ -53,7 +53,7 @@ Improving established .NET applications, diagnosing production issues, strengthe
 
 ## Core Technologies
 
-**Primary:** C#, .NET 8\10, ASP.NET Core, Web API, SQL Server, T-SQL, Dapper, Entity Framework Core\
+**Primary:** C#, .NET 8/10, ASP.NET Core, Web API, SQL Server, T-SQL, Dapper, Entity Framework Core\
 **Data & Integration:** REST APIs, JSON, ETL, data imports/exports, background processing, SQLite, PostgreSQL\
 **Cloud & Operations:** Azure, Azure Functions, Azure Blob Storage, Azure Arc, Microsoft Defender for Cloud\
 **AI & Development Tools:** Anthropic Claude Code, OpenAI Codex, LM Studio, Local LLMs, Embeddings, RAG\
